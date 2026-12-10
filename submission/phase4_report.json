@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-syhqbgzlra-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-4834d818-b7e9-44db-a94-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-e22892",
+    "chat_replies": 3,
+    "instance": "e7509672",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be the must are she both you;\nFor here rest whench was it a can threath you. Yo",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "de3e829a",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
