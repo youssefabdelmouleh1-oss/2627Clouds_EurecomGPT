@@ -1,0 +1,30 @@
+{
+  "phase": "2",
+  "environment": {
+    "colab": true
+  },
+  "attention": {
+    "naive_ms": 445.725,
+    "vectorized_ms": 12.025,
+    "speedup": 37.07
+  },
+  "threads": {
+    "1": 2515.397,
+    "2": 1904.253,
+    "4": 2455.117,
+    "8": 2457.51
+  },
+  "devices": {
+    "cpu_ms": 432431.3,
+    "gpu_ms": 12758.8
+  },
+  "training": {
+    "steps": 2000,
+    "final_loss": 1.4715,
+    "param_count": 4935680
+  },
+  "sample": "\n\nince breasor the decess to citurt in in cries;\nIt necking rave thy trave thus. God not my matte,\nWe have reqicin like it drunk'd misteng. While\nPetres, has mine he hath humbler--\n\nQUEN GENT:\nBut chas",
+  "model": {
+    "gcs_url": "https://storage.googleapis.com/project-4834d818-b7e9-44db-a94-eurecomgpt/model.safetensors"
+  }
+}
